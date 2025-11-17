@@ -1,0 +1,18 @@
+# Arquivos compilados do Java
+*.class
+*.jar
+*.war
+/target/
+
+# Arquivos do NetBeans/Eclipse/IntelliJ
+.idea/
+.project
+.classpath
+nbproject/
+*.iml
+
+# Arquivos do VS Code
+.vscode/
+
+# Logs
+*.log
